@@ -1,0 +1,58 @@
+{
+  "router_rules": {
+    "version": "utility_v1_dev_calibrated",
+    "type_scores": {
+      "FACT": 0.7,
+      "SEARCH": 0.95,
+      "COMPARE": 0.85,
+      "SUMMARY": 0.8,
+      "MIXED": 0.9,
+      "UNKNOWN": 0.65
+    },
+    "llm_scores": {
+      "FACT": 0.3,
+      "SEARCH": 0.05,
+      "COMPARE": 0.05,
+      "SUMMARY": 0.1,
+      "MIXED": 0.05,
+      "UNKNOWN": 0.2
+    },
+    "rerank_type_needs": {
+      "FACT": 0.25,
+      "SEARCH": 0.85,
+      "COMPARE": 0.45,
+      "SUMMARY": 0.7,
+      "MIXED": 0.8,
+      "UNKNOWN": 0.5
+    },
+    "alpha": 0.4,
+    "beta": 0.2,
+    "eta": 0.1,
+    "delta": 0.1,
+    "mu": 0.2,
+    "gamma": 0.0,
+    "lambda_llm": 0.5,
+    "gap_scale": 0.12,
+    "context_budget_tokens": 900
+  },
+  "router_config_path": "artifacts/generation/router_utility_config.json",
+  "utility_formula": {
+    "U_dense": "alpha*T + beta*R + eta*Gap + delta*E - gamma*C",
+    "U_rerank": "alpha*T + beta*(1-Gap) + mu*M - gamma*C",
+    "U_llm": "lambda_llm*L - alpha*T - 0.05*E",
+    "route": "argmax(U_llm, U_dense, U_rerank)"
+  },
+  "route_distribution": {
+    "rag_dense": 3,
+    "rag_rerank": 7
+  },
+  "reuse_baselines": false,
+  "baseline_paths": {
+    "llm_only": "/home/jiheechoi0102/jihi/artifacts/generation/llm_only_hallucination_stress.jsonl",
+    "always_rag_dense": "/home/jiheechoi0102/jihi/artifacts/generation/always_rag_dense_hallucination_stress.jsonl",
+    "always_rag_rerank": "/home/jiheechoi0102/jihi/artifacts/generation/always_rag_rerank_hallucination_stress.jsonl"
+  },
+  "dense_top_k": 20,
+  "context_top_k": 5,
+  "reranker_model_name": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"
+}

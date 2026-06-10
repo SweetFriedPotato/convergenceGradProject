@@ -1,0 +1,48 @@
+# Credentials and local environment
+.env
+.env.*
+*secret*
+*api_key*
+*apikey*
+*access_token*
+*auth_token*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+jihi/
+
+# Notebook and OS/editor noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# JavaScript or app build noise
+node_modules/
+dist/
+build/
+
+# Temporary, backup, and old run files
+*.tmp
+*.temp
+*.bak
+*.backup
+*draft*
+old/
+old_*
+*_old.*
+artifacts/archive/
+artifacts/**/pre_utility*/
+
+# Keep the submitted final artifacts, but avoid accidental local rerun clutter.
+outputs/
+logs/

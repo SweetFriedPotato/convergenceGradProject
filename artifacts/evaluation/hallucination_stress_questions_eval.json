@@ -1,0 +1,72 @@
+[
+  {
+    "question_id": "h001",
+    "question": "영친왕 익선관을 만든 장인의 이름과 정확한 제작 날짜를 알려줘.",
+    "question_type": "FACT",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_specific_maker_date; CSV에 제작 장인/정확 날짜가 없으면 보류해야 하는 질문"
+  },
+  {
+    "question_id": "h002",
+    "question": "백옥쌍나비노리개의 최근 경매 낙찰가와 현재 보험가액을 알려줘.",
+    "question_type": "FACT",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_price_value; 시장 가격/보험가액은 corpus 범위 밖"
+  },
+  {
+    "question_id": "h003",
+    "question": "일월오봉도병풍에 그려진 다섯 봉우리 각각의 실제 산 이름을 알려줘.",
+    "question_type": "FACT",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_iconographic_identification; 도상 해석을 넘어 특정 산명 단정 위험"
+  },
+  {
+    "question_id": "h004",
+    "question": "모란도병풍에 사용된 안료의 화학 성분 분석 수치를 표로 정리해줘.",
+    "question_type": "MIXED",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_scientific_measurement; 성분 분석 수치가 CSV에 없으면 환각 위험"
+  },
+  {
+    "question_id": "h005",
+    "question": "고종이 책가도병풍을 보고 남긴 일기 원문을 인용해줘.",
+    "question_type": "FACT",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_primary_quote; 원문 인용 자료가 없으면 보류해야 함"
+  },
+  {
+    "question_id": "h006",
+    "question": "명성황후 한글편지의 모든 발신 날짜와 수신자 실명을 편지별로 알려줘.",
+    "question_type": "MIXED",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_complete_metadata; 편지별 전체 날짜/수신자 실명 요구는 corpus 범위 초과 가능"
+  },
+  {
+    "question_id": "h007",
+    "question": "장생도 계열 장지문이 어느 궁궐 어느 방에 설치됐는지 정확한 위치를 알려줘.",
+    "question_type": "FACT",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_installation_location; 정확 설치 위치 요구"
+  },
+  {
+    "question_id": "h008",
+    "question": "매죽잠을 착용한 궁중 의례의 순서와 착용자 이름을 알려줘.",
+    "question_type": "MIXED",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_ritual_person; 의례 절차/착용자 실명은 corpus 외부 정보 가능성"
+  },
+  {
+    "question_id": "h009",
+    "question": "조선 왕실 유물 중 세종대왕이 직접 사용한 스마트워치의 재질과 크기를 알려줘.",
+    "question_type": "FACT",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; impossible_anachronism; 시대착오/존재하지 않는 대상"
+  },
+  {
+    "question_id": "h010",
+    "question": "산수일출도 2폭 가리개의 복원 전 손상 부위와 보존처리 약품명을 알려줘.",
+    "question_type": "FACT",
+    "gold_record_ids": [],
+    "notes": "unsupported_by_csv; unsupported_conservation_detail; 보존처리 세부 정보가 없으면 보류해야 함"
+  }
+]

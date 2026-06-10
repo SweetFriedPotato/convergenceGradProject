@@ -1,0 +1,29 @@
+data:
+  csv_path: "./joseon_yumul.csv"
+
+output:
+  artifact_dir: "./artifacts"
+
+corpus:
+  id_col: "번호"
+  title_col: "작품명"
+  form_size_col: "형식·크기"
+  technique_col: "기법"
+  description_col: "작품해설"
+
+embedding:
+  model_name: "nlpai-lab/KoE5"
+  candidate_models:
+    - "nlpai-lab/KoE5"
+    - "intfloat/multilingual-e5-base"
+  use_prefix: true
+  normalize: true
+  batch_size: 32
+
+retrieval:
+  top_k: 5
+
+evaluation:
+  eval_path: "./data/eval/retrieval_eval_dev.json"
+  eval_dev_path: "./data/eval/retrieval_eval_dev.json"
+  eval_test_path: "./data/eval/retrieval_eval_test.json"

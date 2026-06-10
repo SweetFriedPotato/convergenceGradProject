@@ -1,0 +1,42 @@
+﻿question_id,question,gold_question_type,predicted_question_type,correct,matched_rule,rationale,split_candidate,user_role
+q001,해돋이 장면과 산수 구성이 함께 들어간 2폭 가리개 작품의 형식과 특징을 알려줘.,FACT,FACT,1,R6_single_fact_or_explanation,단일 유물/속성 설명 중심 질문,dev,visitor_like
+q002,"기러기와 갈대, 물가 풍경이 함께 보이는 2폭 가리개는 어떤 소재를 중심으로 그린 작품이야?",FACT,FACT,1,R6_single_fact_or_explanation,단일 유물/속성 설명 중심 질문,dev,visitor_like
+q003,봉황과 학을 함께 그린 길상화의 대표 도상과 해설 핵심을 설명해줘.,FACT,FACT,1,R6_single_fact_or_explanation,단일 유물/속성 설명 중심 질문,dev,docent_like
+q004,도원도 계열로 설명되는 2폭 산수 가리개를 찾아 작품명과 기법을 알려줘.,SEARCH,SEARCH,1,R4_find_list_request,찾기/나열/선택 중심의 검색형 질문,test,visitor_like
+q005,해·달·다섯 봉우리 도상이 반복되는 왕실 상징 병풍 계열 유물을 찾아줘.,SEARCH,SEARCH,1,R4_find_list_request,찾기/나열/선택 중심의 검색형 질문,dev,visitor_like
+q006,모란을 중심 주제로 삼는 모란도병풍 작품군을 찾아줘.,SEARCH,SEARCH,1,R4_find_list_request,찾기/나열/선택 중심의 검색형 질문,test,visitor_like
+q007,매화·대나무 중심 화면과 수묵 난초 중심 화면의 표현 기법 차이를 비교해줘.,COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,test,docent_like
+q008,해돋이 장면이 있는 산수 가리개와 도원도 계열 산수 가리개의 공통점과 차이를 설명해줘.,COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,test,docent_like
+q009,화조를 주제로 한 병풍군과 무예 장면 중심 병풍군은 주제가 어떻게 다른지 비교해줘.,COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,dev,docent_like
+q010,문방구·서책 정물화와 기물·절지 정물화의 구성 요소 차이를 비교해줘.,COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,dev,docent_like
+q011,장수 상징 병풍과 모란 중심 길상 병풍의 상징 체계를 비교해줘.,COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,dev,docent_like
+q013,매죽잠 계열 유물을 중심으로 형태 특징과 비녀 계열 장신구라는 점을 함께 설명해줘.,MIXED,MIXED,1,R2_group_basis_synthesis,특정 유물군을 근거로 설명/정리하는 복합형 질문,test,docent_like
+q014,산호노리개와 백옥쌍나비노리개를 찾아 재질과 장식 요소의 차이를 같이 설명해줘.,MIXED,MIXED,1,R3_retrieval_plus_synthesis,검색/선택 요청과 설명/정리 요청이 결합된 복합형 질문,dev,visitor_like
+q015,명성황후 한글편지 유물군을 바탕으로 문서 성격과 반복되는 내용 표현을 설명해줘.,MIXED,MIXED,1,R2_group_basis_synthesis,특정 유물군을 근거로 설명/정리하는 복합형 질문,dev,curation_like
+q016,두루주머니류 유물을 찾아 유형별 특징을 정리해줘.,MIXED,MIXED,1,R3_retrieval_plus_synthesis,검색/선택 요청과 설명/정리 요청이 결합된 복합형 질문,dev,docent_like
+q017,왕실 상징 도상 병풍군 해설의 핵심을 간단히 요약해줘.,SUMMARY,SUMMARY,1,R5_explicit_summary,요약 요청 표현이 명시된 질문,dev,docent_like
+q018,서책·문방구를 중심으로 구성된 책거리 병풍 계열의 시각적 주제를 요약해줘.,SUMMARY,SUMMARY,1,R5_explicit_summary,요약 요청 표현이 명시된 질문,test,docent_like
+t001,"일월오봉도 병풍과 장지문은 어떤 대표 도상을 공유하고, 형식 표기는 어떻게 다른지 비교해줘.",COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,dev,docent_like
+t002,십장생도병풍과 모란도병풍이 강조하는 길상 소재를 비교해줘.,COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,dev,docent_like
+t005,명성황후 한글편지 유물군을 바탕으로 편지의 공통 안부 표현과 날씨 관련 서술을 정리해줘.,MIXED,MIXED,1,R2_group_basis_synthesis,특정 유물군을 근거로 설명/정리하는 복합형 질문,dev,curation_like
+t008,책가도병풍 해설에서 반복되는 공간 구성과 시각적 특징을 간단히 요약해줘.,SUMMARY,SUMMARY,1,R5_explicit_summary,요약 요청 표현이 명시된 질문,test,docent_like
+n001,일월오봉도병풍은 주로 어디에 놓였다고 설명돼?,FACT,FACT,1,R6_single_fact_or_explanation,단일 유물/속성 설명 중심 질문,dev,visitor_like
+n002,백옥쌍나비노리개에는 어떤 재료와 장식 소재가 사용됐어?,FACT,FACT,1,R6_single_fact_or_explanation,단일 유물/속성 설명 중심 질문,dev,visitor_like
+n003,책가도병풍은 왜 ‘책거리 그림’이라고 불리는지 설명해줘.,FACT,FACT,1,R6_single_fact_or_explanation,단일 유물/속성 설명 중심 질문,test,visitor_like
+n004,일월오봉도 장지문 형식 유물들을 찾아줘.,SEARCH,SEARCH,1,R4_find_list_request,찾기/나열/선택 중심의 검색형 질문,dev,visitor_like
+n005,책가도병풍 작품군을 찾아 병풍 폭수를 함께 알려줘.,SEARCH,SEARCH,1,R4_find_list_request,찾기/나열/선택 중심의 검색형 질문,test,visitor_like
+n006,명성황후 한글편지 유물군을 모두 찾아줘.,SEARCH,SEARCH,1,R4_find_list_request,찾기/나열/선택 중심의 검색형 질문,dev,curation_like
+n007,모란도병풍 해설에서 공통적으로 강조되는 시각적 특징과 상징을 요약해줘.,SUMMARY,SUMMARY,1,R5_explicit_summary,요약 요청 표현이 명시된 질문,test,docent_like
+n008,매죽잠 유물군의 공통적인 형태와 장식 특징을 요약해줘.,SUMMARY,SUMMARY,1,R5_explicit_summary,요약 요청 표현이 명시된 질문,dev,docent_like
+n009,명성황후 한글편지들에서 반복되는 안부·날씨 서술의 공통점을 요약해줘.,SUMMARY,SUMMARY,1,R5_explicit_summary,요약 요청 표현이 명시된 질문,dev,curation_like
+n010,책가도병풍 작품군을 찾아 병풍 형식과 화면에 반복되는 핵심 요소를 함께 정리해줘.,MIXED,MIXED,1,R3_retrieval_plus_synthesis,검색/선택 요청과 설명/정리 요청이 결합된 복합형 질문,dev,docent_like
+n011,"일월오봉도병풍 중에서 형식 표기가 남아 있는 작품을 골라, 형식과 대표 도상을 함께 정리해줘.",MIXED,MIXED,1,R3_retrieval_plus_synthesis,검색/선택 요청과 설명/정리 요청이 결합된 복합형 질문,dev,curation_like
+n012,모란도병풍 작품군을 찾아 폭수와 모란·괴석 구성 여부를 함께 정리해줘.,MIXED,MIXED,1,R3_retrieval_plus_synthesis,검색/선택 요청과 설명/정리 요청이 결합된 복합형 질문,test,curation_like
+a001,"영친왕의 익선관은 어떤 재료로 만들었고, 외형에서 눈에 띄는 특징은 무엇이야?",FACT,FACT,1,R6_single_fact_or_explanation,단일 유물/속성 설명 중심 질문,test,visitor_like
+a002,장생도 계열 장지문 유물들을 찾아줘.,SEARCH,SEARCH,1,R4_find_list_request,찾기/나열/선택 중심의 검색형 질문,dev,visitor_like
+a003,조끼 유물들 가운데 주머니가 달린 사례들을 찾아줘.,SEARCH,SEARCH,1,R4_find_list_request,찾기/나열/선택 중심의 검색형 질문,dev,visitor_like
+a004,영친왕의 망건과 탕건은 재료와 형태 설명에서 어떤 차이가 있어?,COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,test,visitor_like
+a005,연잉군초상과 영조어진은 인물 표현 방식과 복식에서 어떻게 다르게 보인다고 설명돼?,COMPARE,COMPARE,1,R1_explicit_compare,비교/차이 표현이 명시되어 비교형 질문으로 분류,dev,docent_like
+a006,일월반도도팔첩병 해설에서 반복되는 상징 요소와 화면 구성을 짧게 요약해줘.,SUMMARY,SUMMARY,1,R5_explicit_summary,요약 요청 표현이 명시된 질문,dev,docent_like
+a007,영친왕의 옥대와 목화를 찾아 재료와 외형 특징을 함께 설명해줘.,MIXED,MIXED,1,R3_retrieval_plus_synthesis,검색/선택 요청과 설명/정리 요청이 결합된 복합형 질문,dev,visitor_like
+a008,"궁중 제례용 기물이 그려진 병풍을 찾아, 화면에 함께 적힌 정보의 특징을 정리해줘.",MIXED,MIXED,1,R3_retrieval_plus_synthesis,검색/선택 요청과 설명/정리 요청이 결합된 복합형 질문,test,curation_like

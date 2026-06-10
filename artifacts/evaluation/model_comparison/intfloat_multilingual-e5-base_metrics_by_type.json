@@ -1,0 +1,67 @@
+{
+  "FACT": {
+    "question_count": 3.0,
+    "recall@1": 0.0,
+    "multi_gold_coverage@1": 0.0,
+    "avg_gold_retrieved_ratio@1": 0.0,
+    "recall@3": 0.6666666666666666,
+    "multi_gold_coverage@3": 0.6666666666666666,
+    "avg_gold_retrieved_ratio@3": 0.6666666666666666,
+    "recall@5": 0.6666666666666666,
+    "multi_gold_coverage@5": 0.6666666666666666,
+    "avg_gold_retrieved_ratio@5": 0.6666666666666666,
+    "mrr": 0.3333333333333333
+  },
+  "SEARCH": {
+    "question_count": 3.0,
+    "recall@1": 0.6666666666666666,
+    "multi_gold_coverage@1": 0.0,
+    "avg_gold_retrieved_ratio@1": 0.0625,
+    "recall@3": 0.6666666666666666,
+    "multi_gold_coverage@3": 0.0,
+    "avg_gold_retrieved_ratio@3": 0.16666666666666666,
+    "recall@5": 1.0,
+    "multi_gold_coverage@5": 0.0,
+    "avg_gold_retrieved_ratio@5": 0.4375,
+    "mrr": 0.75
+  },
+  "COMPARE": {
+    "question_count": 6.0,
+    "recall@1": 0.5,
+    "multi_gold_coverage@1": 0.0,
+    "avg_gold_retrieved_ratio@1": 0.13888888888888887,
+    "recall@3": 0.6666666666666666,
+    "multi_gold_coverage@3": 0.16666666666666666,
+    "avg_gold_retrieved_ratio@3": 0.39999999999999997,
+    "recall@5": 0.8333333333333334,
+    "multi_gold_coverage@5": 0.16666666666666666,
+    "avg_gold_retrieved_ratio@5": 0.48333333333333334,
+    "mrr": 0.625
+  },
+  "MIXED": {
+    "question_count": 4.0,
+    "recall@1": 0.5,
+    "multi_gold_coverage@1": 0.0,
+    "avg_gold_retrieved_ratio@1": 0.1125,
+    "recall@3": 0.75,
+    "multi_gold_coverage@3": 0.0,
+    "avg_gold_retrieved_ratio@3": 0.37083333333333335,
+    "recall@5": 0.75,
+    "multi_gold_coverage@5": 0.5,
+    "avg_gold_retrieved_ratio@5": 0.65,
+    "mrr": 0.5833333333333333
+  },
+  "SUMMARY": {
+    "question_count": 2.0,
+    "recall@1": 0.0,
+    "multi_gold_coverage@1": 0.0,
+    "avg_gold_retrieved_ratio@1": 0.0,
+    "recall@3": 0.5,
+    "multi_gold_coverage@3": 0.0,
+    "avg_gold_retrieved_ratio@3": 0.25,
+    "recall@5": 0.5,
+    "multi_gold_coverage@5": 0.5,
+    "avg_gold_retrieved_ratio@5": 0.5,
+    "mrr": 0.25
+  }
+}
